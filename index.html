@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Uma parte bonita do meu mundo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FUNDO -->
+    <div class="background">
+        <div class="ambient ambient1"></div>
+        <div class="ambient ambient2"></div>
+        <canvas id="backgroundCanvas"></canvas>
+    </div>
+
+    <!-- INTRODUÇÃO -->
+    <main class="main">
+
+        <section class="intro" id="intro">
+
+            <div class="small-heart">♡</div>
+
+            <h1>Tenho uma coisa<br>bonita pra te mostrar.</h1>
+
+            <p>
+                Talvez eu nunca consiga explicar direito
+                o quanto gosto de olhar pra você.
+            </p>
+
+            <button id="revealButton">
+                Olha só
+                <span>♡</span>
+            </button>
+
+        </section>
+
+        <!-- RETRATO -->
+        <section class="portrait-section" id="portraitSection">
+
+            <div class="portrait-frame">
+
+                <canvas id="portraitCanvas"></canvas>
+
+            </div>
+
+            <div class="final-message" id="finalMessage">
+
+                <h2>Você é a minha parte favorita.</h2>
+
+                <p>
+                    Entre tantas coisas bonitas nesse mundo,
+                    meu olhar sempre acaba encontrando você.
+                </p>
+
+                <div class="signature">
+                    Com amor, Zidane. ❤️
+                </div>
+
+            </div>
+
+            <button id="againButton">
+                Ver novamente
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
